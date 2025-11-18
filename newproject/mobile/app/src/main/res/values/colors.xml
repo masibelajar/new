@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_color">#2196F3</color>
+    <color name="card_background">#F5F5F5</color>
+
+    <color name="high_confidence">#4CAF50</color>
+    <color name="medium_confidence">#FF9800</color>
+    <color name="low_confidence">#F44336</color>
+    <color name="no_detection">#9E9E9E</color>
+    <color name="colorPrimary">#6200EE</color>
+</resources>
